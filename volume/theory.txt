@@ -1,0 +1,8 @@
+ to save pod data so that if pod is deleted data is saved
+to persist data and bind it with host
+
+there are two things 
+1.persistent volume 
+2.persistent volume claim
+
+

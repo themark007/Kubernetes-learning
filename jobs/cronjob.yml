@@ -1,0 +1,19 @@
+#task running at a particular schedule
+kind : CronJob
+apiVersion: batch/v1
+metadata:
+  name: minute-backup
+  namespace: nginx
+
+spec:
+  schedule: "*/2 * * * *"
+  jobTemplate:
+    spec:
+      template:
+        metadata: minute-backup
+      labels:
+        app: minute-backup
+
+      spec:
+        containers:
+        - name  
